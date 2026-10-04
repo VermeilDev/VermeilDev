@@ -3,7 +3,8 @@
 # Vermeil
 
 <p align="center">
-  <strong>A modern, tactile, and privacy-focused Minecraft: Java Edition desktop ecosystem.</strong>
+  <strong>A modern, tactile, and privacy-focused Minecraft: Java Edition desktop ecosystem.</strong><br/>
+  Created and maintained by <a href="https://github.com/Davekb1976"><strong>@Davekb1976</strong></a>.
 </p>
 
 <p align="center">
@@ -47,6 +48,12 @@ Our codebase and engineering workflows are guided by the **"Ponytail" Lazy Senio
 * **The Decision Ladder**: Stop at the first rung that holds — Does it need to be built at all? (YAGNI) $\to$ Does it already exist in the codebase? $\to$ Does the standard library do this? $\to$ Does a native platform feature cover it? $\to$ Does an installed dependency solve it? $\to$ Shortest working diff wins.
 * **Root Causes Over Symptoms**: Grep every caller; fix the shared root cause once rather than patching symptoms.
 * **Zero Unrequested Abstractions**: Deletion over addition. Boring over clever. Fewest files possible.
+
+---
+
+### 👤 Ecosystem Maintainer
+
+The entire Vermeil ecosystem (Launcher, Companion Mod, and Cloud Roaming) is created, maintained, and directed by **Dave** ([@Davekb1976](https://github.com/Davekb1976)).
 
 ---
 
