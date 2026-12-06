@@ -11,7 +11,7 @@
   <a href="https://vermeillauncher.app/"><img src="https://img.shields.io/badge/Website-vermeillauncher.app-2dd4ef?style=flat-square&logo=cloudflare&logoColor=white&labelColor=15141a" alt="Website" /></a>
   <a href="https://github.com/VermeilDev/Vermeil-Launcher"><img src="https://img.shields.io/badge/Launcher-Tauri%202%20%7C%20Rust-8b5cf6?style=flat-square&logo=tauri&logoColor=white&labelColor=15141a" alt="Launcher" /></a>
   <a href="https://github.com/VermeilDev/Vermeil-Companion"><img src="https://img.shields.io/badge/Companion-Minecraft%20Mod-ec4899?style=flat-square&logo=openjdk&logoColor=white&labelColor=15141a" alt="Companion" /></a>
-  <a href="https://github.com/VermeilDev/VermeilDev/blob/main/HISTORY.md"><img src="https://img.shields.io/badge/History-7%20Landmark%20Eras-f59e0b?style=flat-square&logo=git&logoColor=white&labelColor=15141a" alt="History" /></a>
+  <a href="https://github.com/VermeilDev/VermeilDev/blob/main/HISTORY.md"><img src="https://img.shields.io/badge/History-8%20Landmark%20Eras-f59e0b?style=flat-square&logo=git&logoColor=white&labelColor=15141a" alt="History" /></a>
   <a href="https://vermeillauncher.app/privacy.html"><img src="https://img.shields.io/badge/Telemetry-0%25%20Verified-10b981?style=flat-square&logo=gnuprivacyguard&logoColor=white&labelColor=15141a" alt="Privacy" /></a>
 </p>
 
@@ -32,7 +32,7 @@
 
 ### ✨ Key Features & Design
 
-* 🎛️ **Tactile Bento Design System**: Custom modern UI featuring modular Bento card grids, tactile switches, sunken recessed wells, and in-process Win32 shell icon synchronization.
+* 🎛️ **Obsidian Studio Design System**: Matte dark interface featuring tight hardware radii, mechanical 3D keycaps, smoked-glass floating dock, flush-bottom workbenches, and 6 calibrated themes with in-process Win32 shell icon synchronization.
 * 🛡️ **Zero Telemetry & Local-First**: Complete user privacy. No telemetry beacons, no analytics, no background tracking. Credentials and session tokens are encrypted at rest with hardware-backed DPAPI or POSIX permissions.
 * 🎴 **3D Character Studio & Custom Capes**: Built-in WebGL skin and cape designer supporting static and animated capes, baked directly into the companion mod without network overhead.
 * ⚡ **High-Performance Launch Pipeline**: Sub-millisecond loader profile caching, multi-threaded asset downloads with bounded concurrency, and offline launch support.

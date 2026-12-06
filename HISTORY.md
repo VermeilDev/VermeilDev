@@ -1,6 +1,6 @@
 # Evolution of Vermeil: Historical Milestones & UI Progression
 
-Vermeil began in May 2026 as an exploration into building an ultra-fast, local-first Minecraft launcher without webview lag or telemetry. This document chronicles its architectural and visual journey across seven landmark eras.
+Vermeil began in May 2026 as an exploration into building an ultra-fast, local-first Minecraft launcher without webview lag or telemetry. This document chronicles its architectural and visual journey across eight landmark eras.
 
 ---
 
@@ -14,9 +14,10 @@ flowchart TD
     E4["4. Native Calibration<br/>(June 2026)"]
     E5["5. Tactile Overhaul<br/>(July - Aug 2026)"]
     E6["6. Monolith & Mod Era<br/>(Sept 20-28, 2026)"]
-    E7["7. Modern Organization<br/>(Sept 30, 2026 - Present)"]
+    E7["7. Modern Organization<br/>(Sept 30, 2026)"]
+    E8["8. Obsidian Studio Overhaul<br/>(Dec 2026 - Present)"]
 
-    E1 --> E2 --> E3 --> E4 --> E5 --> E6 --> E7
+    E1 --> E2 --> E3 --> E4 --> E5 --> E6 --> E7 --> E8
 ```
 
 ---
@@ -133,7 +134,7 @@ A comprehensive release cycle culminating in full feature maturity and the intro
 
 ---
 
-### 7. Modern Architecture: Vermeil v0.1.0-alpha.1 (Current)
+### 7. Modern Architecture: Vermeil v0.1.0-alpha.1 (September 2026)
 * **Milestone Release:** `v0.1.0-alpha.1` (September 30, 2026)
 
 To establish an open, long-term foundation, the project transitioned to the official **`VermeilDev`** organization:
@@ -146,4 +147,45 @@ To establish an open, long-term foundation, the project transitioned to the offi
 
 <p align="center">
   <img src="assets/history/08-vermeil-v0.1.0-alpha.1.gif" alt="Modern Vermeil v0.1.0-alpha.1 UI Recording" width="760" />
+</p>
+
+---
+
+### 8. Obsidian Studio Overhaul: Vermeil v0.1.0-alpha.17 (Current)
+* **Milestone Release:** `v0.1.0-alpha.17` (December 6, 2026)
+
+A ground-up visual and performance overhaul unifying every screen under Vermeil's **Obsidian Studio** design language — pairing matte dark surfaces, `24×24px` dot-matrix stages, tight machined hardware radii (`5 / 7 / 11 / 14px`), and mechanical keycaps with instant screen navigation.
+
+#### Key Capabilities:
+- **Two-Stage Full-Viewport Home Console:** Stage 1 presents the 3D WebGL character launch stage, local session telemetry, and a scrollbar-free 4-column split-cassette switcher (`All Recent`, `Worlds`, `Servers`); Stage 2 reveals an auto-measured exact-fit 16:10 Minecraft Java News deck connected via edge horizon filament cues.
+- **Refined 6-Theme Palette:** Recalibrated colorways — **Aurora**, **Jade**, **Ember**, **Graphite**, **Abyss**, and **Amethyst** — with live Win32 COM shell shortcut and taskbar icon sync and zero 8-bit gradient Mach banding.
+- **Smoked-Glass Floating Dock & Keycaps:** Pop-up mechanical navigation keycaps, integrated multi-position pagination bar, live downloads wing, and a GPU-composited specular glint on the center action keycap.
+- **Structured Transfer Ledger & Flush Workbenches:** Reworked Downloads into a searchable 5-column transfer ledger with conditional active queue, and unified Custom Setup & Import Instance into flush-bottom two-column workbenches with an internally scrolling Share Code mod inspector.
+- **Instant Navigation Pipeline:** Idle-time lazy chunk prefetching, shared in-memory IPC read caching with request deduplication, and direct route-class CSS eliminating expensive `:has()` tree scans.
+
+#### Core Dock Screens (`v0.1.0-alpha.17`):
+
+<p align="center">
+  <img src="assets/history/09-vermeil-v0.1.0-alpha.17-home.jpg" alt="Vermeil v0.1.0-alpha.17 — Home Screen" width="760" /><br/>
+  <sub><strong>Home</strong> — Two-stage launch console, 3D character stage, and split-cassette recent world switcher</sub>
+</p>
+
+<p align="center">
+  <img src="assets/history/09-vermeil-v0.1.0-alpha.17-library.jpg" alt="Vermeil v0.1.0-alpha.17 — Library Screen" width="760" /><br/>
+  <sub><strong>Library</strong> — Cartridge instance shelf, recent screenshots strip, and local workspace telemetry</sub>
+</p>
+
+<p align="center">
+  <img src="assets/history/09-vermeil-v0.1.0-alpha.17-create.png" alt="Vermeil v0.1.0-alpha.17 — Create Instance Screen" width="760" /><br/>
+  <sub><strong>Create Instance</strong> — Custom setup, community modpack browser, and archive / share-code importer</sub>
+</p>
+
+<p align="center">
+  <img src="assets/history/09-vermeil-v0.1.0-alpha.17-skins.png" alt="Vermeil v0.1.0-alpha.17 — Skins & Capes Studio" width="760" /><br/>
+  <sub><strong>Skins &amp; Capes</strong> — Full-bleed Open Locker 3D studio over a glare-free dot-matrix stage</sub>
+</p>
+
+<p align="center">
+  <img src="assets/history/09-vermeil-v0.1.0-alpha.17-settings.jpg" alt="Vermeil v0.1.0-alpha.17 — Settings Screen" width="760" /><br/>
+  <sub><strong>Settings</strong> — 6 calibrated Obsidian Studio themes, dock &amp; display controls, and lifecycle preferences</sub>
 </p>
