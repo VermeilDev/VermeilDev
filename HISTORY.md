@@ -189,3 +189,10 @@ A ground-up visual and performance overhaul unifying every screen under Vermeil'
   <img src="assets/history/09-vermeil-v0.1.0-alpha.17-settings.jpg" alt="Vermeil v0.1.0-alpha.17 — Settings Screen" width="760" /><br/>
   <sub><strong>Settings</strong> — 6 calibrated Obsidian Studio themes, dock &amp; display controls, and lifecycle preferences</sub>
 </p>
+
+#### Instance Workbench (`v0.1.0-alpha.18` — Upcoming):
+
+<p align="center">
+  <img src="assets/history/10-vermeil-v0.1.0-alpha.18-instance.jpg" alt="Vermeil v0.1.0-alpha.18 — Instance Content Ledger & Live Inspector" width="760" /><br/>
+  <sub><strong>Instance Workbench</strong> — Slim unified top bar, scannable Content Ledger, Tabbed Live Inspector (Overview &amp; Versions), Files explorer ledger, and centered Pagination Dock</sub>
+</p>
