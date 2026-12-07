@@ -202,3 +202,10 @@ A ground-up visual and performance overhaul unifying every screen under Vermeil'
   <img src="assets/history/10-vermeil-v0.1.0-alpha.18-modpacks.jpg" alt="Vermeil v0.1.0-alpha.18 — Browse Modpacks Ledger & Live Inspector" width="760" /><br/>
   <sub><strong>Browse Modpacks</strong> — Unified Modrinth/CurseForge/Favorites top tabs, 12-row Modpack Ledger, and live Tabbed Inspector with release picker and clickable installed instances</sub>
 </p>
+
+#### Spotlight Quick Switcher (`v0.1.0-alpha.19` — Upcoming):
+
+<p align="center">
+  <img src="assets/history/11-vermeil-v0.1.0-alpha.19-quick-switch.jpg" alt="Vermeil v0.1.0-alpha.19 — Spotlight Quick Switch Palette" width="760" /><br/>
+  <sub><strong>Quick Switch Palette (Ctrl+P)</strong> — Centered keyboard-first instance switcher with instant search, unlimited pinned favorites, 1-click pinning, and direct Play/Stop actions</sub>
+</p>
