@@ -151,16 +151,17 @@ To establish an open, long-term foundation, the project transitioned to the offi
 
 ---
 
-### 8. Obsidian Studio Overhaul: Vermeil v0.1.0-alpha.17 (Current)
-* **Milestone Release:** `v0.1.0-alpha.17` (December 6, 2026)
+### 8. Obsidian Studio Overhaul: Vermeil v0.1.0-alpha.17 – alpha.18 (Current)
+* **Milestone Releases:** `v0.1.0-alpha.17` → `v0.1.0-alpha.18` (December 6, 2026)
 
-A ground-up visual and performance overhaul unifying every screen under Vermeil's **Obsidian Studio** design language — pairing matte dark surfaces, `24×24px` dot-matrix stages, tight machined hardware radii (`5 / 7 / 11 / 14px`), and mechanical keycaps with instant screen navigation.
+A ground-up visual and performance overhaul unifying every screen under Vermeil's **Obsidian Studio** design language — pairing matte dark surfaces, `24×24px` dot-matrix stages, tight machined hardware radii (`5 / 7 / 11 / 14px`), and mechanical keycaps with instant screen navigation and live side-by-side inspection workbenches.
 
 #### Key Capabilities:
 - **Two-Stage Full-Viewport Home Console:** Stage 1 presents the 3D WebGL character launch stage, local session telemetry, and a scrollbar-free 4-column split-cassette switcher (`All Recent`, `Worlds`, `Servers`); Stage 2 reveals an auto-measured exact-fit 16:10 Minecraft Java News deck connected via edge horizon filament cues.
 - **Refined 6-Theme Palette:** Recalibrated colorways — **Aurora**, **Jade**, **Ember**, **Graphite**, **Abyss**, and **Amethyst** — with live Win32 COM shell shortcut and taskbar icon sync and zero 8-bit gradient Mach banding.
 - **Smoked-Glass Floating Dock & Keycaps:** Pop-up mechanical navigation keycaps, integrated multi-position pagination bar, live downloads wing, and a GPU-composited specular glint on the center action keycap.
-- **Structured Transfer Ledger & Flush Workbenches:** Reworked Downloads into a searchable 5-column transfer ledger with conditional active queue, and unified Custom Setup & Import Instance into flush-bottom two-column workbenches with an internally scrolling Share Code mod inspector.
+- **Ledger + Live Tabbed Inspector Workbenches:** Unified both the Instance Content screen and Browse Modpacks into slim 50px top bars paired with scannable 12-row ledgers and live right-hand tabbed inspectors (`Overview | Versions`), eliminating interruptive detail modals while keeping the centered Pagination Dock flush.
+- **Structured File & Transfer Ledgers:** Reworked Downloads into a searchable 5-column transfer ledger, Instance Files into a `.minecraft` breadcrumb file explorer, and Instance Settings into a clean centered document stack.
 - **Instant Navigation Pipeline:** Idle-time lazy chunk prefetching, shared in-memory IPC read caching with request deduplication, and direct route-class CSS eliminating expensive `:has()` tree scans.
 
 #### Core Dock Screens (`v0.1.0-alpha.17`):
@@ -190,9 +191,14 @@ A ground-up visual and performance overhaul unifying every screen under Vermeil'
   <sub><strong>Settings</strong> — 6 calibrated Obsidian Studio themes, dock &amp; display controls, and lifecycle preferences</sub>
 </p>
 
-#### Instance Workbench (`v0.1.0-alpha.18` — Upcoming):
+#### Ledger & Live Inspector Workbenches (`v0.1.0-alpha.18`):
 
 <p align="center">
   <img src="assets/history/10-vermeil-v0.1.0-alpha.18-instance.jpg" alt="Vermeil v0.1.0-alpha.18 — Instance Content Ledger & Live Inspector" width="760" /><br/>
   <sub><strong>Instance Workbench</strong> — Slim unified top bar, scannable Content Ledger, Tabbed Live Inspector (Overview &amp; Versions), Files explorer ledger, and centered Pagination Dock</sub>
+</p>
+
+<p align="center">
+  <img src="assets/history/10-vermeil-v0.1.0-alpha.18-modpacks.jpg" alt="Vermeil v0.1.0-alpha.18 — Browse Modpacks Ledger & Live Inspector" width="760" /><br/>
+  <sub><strong>Browse Modpacks</strong> — Unified Modrinth/CurseForge/Favorites top tabs, 12-row Modpack Ledger, and live Tabbed Inspector with release picker and clickable installed instances</sub>
 </p>
