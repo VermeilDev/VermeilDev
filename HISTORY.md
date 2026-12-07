@@ -151,8 +151,8 @@ To establish an open, long-term foundation, the project transitioned to the offi
 
 ---
 
-### 8. Obsidian Studio Overhaul: Vermeil v0.1.0-alpha.17 – alpha.18 (Current)
-* **Milestone Releases:** `v0.1.0-alpha.17` → `v0.1.0-alpha.18` (December 6, 2026)
+### 8. Obsidian Studio Overhaul: Vermeil v0.1.0-alpha.17 – alpha.19 (Current)
+* **Milestone Releases:** `v0.1.0-alpha.17` → `v0.1.0-alpha.18` → `v0.1.0-alpha.19` (December 6–7, 2026)
 
 A ground-up visual and performance overhaul unifying every screen under Vermeil's **Obsidian Studio** design language — pairing matte dark surfaces, `24×24px` dot-matrix stages, tight machined hardware radii (`5 / 7 / 11 / 14px`), and mechanical keycaps with instant screen navigation and live side-by-side inspection workbenches.
 
@@ -203,7 +203,7 @@ A ground-up visual and performance overhaul unifying every screen under Vermeil'
   <sub><strong>Browse Modpacks</strong> — Unified Modrinth/CurseForge/Favorites top tabs, 12-row Modpack Ledger, and live Tabbed Inspector with release picker and clickable installed instances</sub>
 </p>
 
-#### Spotlight Quick Switcher (`v0.1.0-alpha.19` — Upcoming):
+#### Spotlight Quick Switcher (`v0.1.0-alpha.19`):
 
 <p align="center">
   <img src="assets/history/11-vermeil-v0.1.0-alpha.19-quick-switch.jpg" alt="Vermeil v0.1.0-alpha.19 — Spotlight Quick Switch Palette" width="760" /><br/>
